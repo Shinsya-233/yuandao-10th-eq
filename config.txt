@@ -1,0 +1,4 @@
+# YUANDAO 10th anniversary - warm/pleasant + vocal clarity
+# reduce low-mid mud, boost 1-2k presence, keep 4k peak controlled
+Preamp: -4 dB
+GraphicEQ: 25 3; 40 3; 63 3.5; 100 2; 160 1; 250 0; 400 0; 630 0; 1000 1; 1600 0.5; 2500 -0.5; 4000 -4; 6300 -1; 10000 0; 16000 -2
